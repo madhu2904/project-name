@@ -1,0 +1,35 @@
+<nav class="h-30 bg-cyan-900 text-white shadow shadow-cyan-200 flex items-center justify-between px-10 z-0">
+    <div>
+        <h1 class="sm:text-xl md:text-2xl  font-bold">C H A R I T Y</h1>
+    </div>
+    <div class="hidden lg:flex gap-5">
+        <a [routerLink]="''" routerLinkActive="font-bold " [routerLinkActiveOptions]="{exact:true}">HOME</a>
+
+        <a routerLink='campaign' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">CAMPAIGNS</a>
+
+        <a routerLink='create' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">CREATE
+            CAMPAIGN</a>
+
+        <a routerLink='signup' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">SIGN UP / SIGN
+            IN</a>
+    </div>
+    
+    <i class=" lg:hidden fa-solid fa-bars text-xl text-white" (click)="toggleMenu()"></i>
+
+    @if(isToggled)
+    {
+        <div class="lg:hidden bg-cyan-800 flex flex-col gap-4 p-4 text-xl rounded-md  top-20 right-10 absolute shadow-md shadow-cyan-200 z-1">
+        <a [routerLink]="''" routerLinkActive="font-bold " [routerLinkActiveOptions]="{exact:true}">HOME</a>
+
+        <a routerLink='campaign' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">CAMPAIGNS</a>
+
+        <a routerLink='create' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">CREATE
+            CAMPAIGN</a>
+
+        <a routerLink='signup' routerLinkActive="font-bold" [routerLinkActiveOptions]="{exact:true}">SIGN UP / SIGN
+            IN</a>
+        </div>
+    }
+    
+   
+</nav>
